@@ -21,3 +21,11 @@ flask --app app run
 
 Run these commands from the project directory and ensure the virtual environment
 is active. In VS Code, select the interpreter at `.venv/bin/python`.
+
+
+GIT Commands:
+>> git add .
+>> git commit -am "Hello"
+>> push --set-updtream origin main
+
+
