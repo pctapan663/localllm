@@ -9,6 +9,7 @@ description = "A basic Python project for local LLM experiments"
 requires-python = ">=3.10"
 dependencies = [
     "flask>=3.0",
+    "ollama>=0.6",
 ]
 
 [project.scripts]
@@ -19,3 +20,6 @@ where = ["src"]
 
 [tool.setuptools.package-data]
 localllm = ["templates/*.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
